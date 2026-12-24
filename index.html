@@ -339,20 +339,20 @@ h1,h2,h3,h4,.abh{letter-spacing:-.02em}
 .eye.eg{filter:blur(6px);opacity:.9;mix-blend-mode:screen}
 @keyframes head{
  0%,6%{transform:rotateY(0) rotateZ(0) translate3d(0,0,0)}
- 16%,30%{transform:rotateY(-16deg) rotateZ(-3deg) translate3d(-8px,2px,0)}
- 42%,54%{transform:rotateY(12deg) rotateZ(2deg) translate3d(6px,-2px,0)}
- 66%,82%{transform:rotateY(-2deg) rotateX(7deg) rotateZ(0) translate3d(0,4px,0)}
+ 14%,26%{transform:rotateY(-16deg) rotateZ(-3deg) translate3d(-8px,2px,0)}
+ 38%,50%{transform:rotateY(12deg) rotateZ(2deg) translate3d(6px,-2px,0)}
+ 60%,86%{transform:rotateY(-2deg) rotateX(7deg) rotateZ(0) translate3d(0,4px,0)}
  92%,100%{transform:rotateY(0) rotateZ(0) translate3d(0,0,0)}}
 @keyframes eyec{
  0%,8%{background:#f0cf7a}
- 16%,30%{background:#2cc7e8}
- 38%{background:#f0cf7a}
- 44%,54%{background:#ffffff}
- 62%{background:#f0cf7a}
- 66%{background:#ff4d3d}
- 69%,81%{background:#14171c}
+ 14%,26%{background:#2cc7e8}
+ 32%{background:#f0cf7a}
+ 38%,50%{background:#ffffff}
+ 55%{background:#f0cf7a}
+ 58%{background:#ff4d3d}
+ 61%,87%{background:#14171c}
  90%,100%{background:#f0cf7a}}
-@keyframes blink{0%,86%,90%,100%{transform:scaleY(1)}88%{transform:scaleY(.08)}}
+@keyframes blink{0%,89%,93%,100%{transform:scaleY(1)}91%{transform:scaleY(.08)}}
 @media (hover:none),(prefers-reduced-motion:reduce){.sh,.eye{animation:none}}
 
 /* 24h */
@@ -415,16 +415,42 @@ h1,h2,h3,h4,.abh{letter-spacing:-.02em}
 .hkn{font-size:13.5px;color:var(--tx);margin:12px 0 16px}
 @media(max-width:520px){.hkey{grid-template-columns:1fr}}
 
-.lens{position:absolute;inset:0;-webkit-mask:url(eye.png) center/100% 100% no-repeat;mask:url(eye.png) center/100% 100% no-repeat;opacity:0;animation:lensv 11s linear infinite}
-.lens svg{position:absolute;inset:0;width:100%;height:100%}
+.lens{position:absolute;inset:0;transform-origin:47.45% 37.27%;-webkit-mask:url(eye.png) center/100% 100% no-repeat;mask:url(eye.png) center/100% 100% no-repeat;opacity:0;animation:lensv 11s linear infinite}
+.lens svg{position:absolute;inset:0;width:100%;height:100%;transform:scale(1.32);transform-origin:47.45% 37.27%}
 .lens .ir{transform-box:view-box;transform-origin:177px 142px;animation:iris 11s cubic-bezier(.5,0,.2,1) infinite}
 .lens .gl{transform-box:view-box;transform-origin:177px 142px;animation:glass 11s ease-in-out infinite}
 .lens .rec{animation:rec 1s steps(2) infinite}
-@keyframes lensv{0%,66%{opacity:0;transform:scale(.6)}69%{opacity:1;transform:scale(1)}81%{opacity:1;transform:scale(1)}84%,100%{opacity:0;transform:scale(.8)}}
-@keyframes iris{0%,68%{transform:rotate(0)}74%{transform:rotate(55deg)}78%{transform:rotate(30deg)}100%{transform:rotate(30deg)}}
-@keyframes glass{0%,70%{transform:scale(.7)}75%{transform:scale(1.15)}80%,100%{transform:scale(1)}}
+@keyframes lensv{0%,58%{opacity:0;transform:scale(.6)}61%{opacity:1;transform:scale(1)}86%{opacity:1;transform:scale(1)}88%,100%{opacity:0;transform:scale(.8)}}
+@keyframes iris{0%,61%{transform:rotate(0)}68%{transform:rotate(60deg)}73%{transform:rotate(25deg)}79%{transform:rotate(50deg)}100%{transform:rotate(50deg)}}
+@keyframes glass{0%,62%{transform:scale(.6)}68%{transform:scale(1.2)}73%{transform:scale(.9)}79%,100%{transform:scale(1.05)}}
 @keyframes rec{0%{opacity:1}100%{opacity:.15}}
 @media (hover:none),(prefers-reduced-motion:reduce){.lens,.lens .ir,.lens .gl,.lens .rec{animation:none}}
+
+/* 6x1 */
+.s61b{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;border:1px solid rgba(212,165,55,.45);border-radius:24px;padding:44px;background:radial-gradient(700px 360px at 0% 0%,rgba(212,165,55,.12),transparent 60%),var(--bg2)}
+.s61g{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.s61g div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.s61g b{display:block;font:700 17px/1.2 'Space Grotesk',sans-serif}
+.s61g span{display:block;font-size:13.5px;color:var(--soft);margin-top:6px}
+@media(max-width:960px){.s61b{grid-template-columns:1fr;padding:26px}}
+@media(max-width:560px){.s61g{grid-template-columns:1fr}}
+/* faq */
+.fqw{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;align-items:start}
+.fql{display:flex;flex-direction:column;gap:10px}
+.fq{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 20px;transition:border-color .3s}
+.fq[open]{border-color:rgba(212,165,55,.5)}
+.fq summary{cursor:pointer;list-style:none;padding:18px 28px 18px 0;font:700 16px/1.3 'Space Grotesk',sans-serif;position:relative}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary::after{content:"+";position:absolute;right:0;top:14px;font-size:22px;color:var(--gold2);transition:transform .3s}
+.fq[open] summary::after{transform:rotate(45deg)}
+.fq p{margin:0 0 18px;font-size:14.5px;color:var(--soft)}
+@media(max-width:960px){.fqw{grid-template-columns:1fr}}
+/* whatsapp */
+.fab{position:fixed;right:22px;bottom:22px;z-index:60;display:flex;align-items:center;gap:10px;padding:14px 20px 14px 16px;border-radius:999px;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#111;text-decoration:none;font:700 13px/1 'Space Grotesk',sans-serif;letter-spacing:.06em;text-transform:uppercase;box-shadow:0 14px 40px rgba(0,0,0,.45);transition:transform .25s}
+.fab:hover{transform:translateY(-3px)}
+.fab svg,.mbar svg{width:22px;height:22px;flex:none}
+.mbar{display:none}
+@media(max-width:700px){.fab{display:none}.mbar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(7,8,10,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line)}.mbar a{display:flex;align-items:center;justify-content:center;gap:10px;padding:14px;border-radius:999px;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#111;text-decoration:none;font:700 13px/1 'Space Grotesk',sans-serif;letter-spacing:.06em;text-transform:uppercase}footer{padding-bottom:110px}}
 /* platform */
 .plat{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
 .mods{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:34px}
@@ -990,6 +1016,25 @@ html.lit .glow{opacity:1}
   </div>
 </section>
 
+<section class="s61" id="escala">
+  <div class="wrap">
+    <div class="s61b rv">
+      <div class="s61t">
+        <p class="k">Fim da escala 6x1</p>
+        <h2 class="abh">A escala mudou. <em>Sua segurança não pode parar.</em></h2>
+        <p class="lead" style="margin-top:18px">Com a troca da escala 6x1 pela 5x2, postos que funcionam 24 horas, como portaria, vigilância e limpeza, passam a precisar de mais gente para manter a mesma cobertura. Para condomínios e empresas, isso pesa direto no custo.</p>
+        <a class="btn pri" href="#" data-wa="Olá! Quero revisar a operação do meu condomínio/empresa por causa da mudança da escala 6x1.&#10;Quantas pessoas circulam no local:&#10;Tamanho da área:&#10;Postos atuais (portaria, vigilância, limpeza) e horários:" style="margin-top:26px">Quero revisar minha operação</a>
+      </div>
+      <div class="s61g">
+        <div><b>Redesenho dos postos</b><span>Analisamos cada posto e horário para montar a escala certa, sem buracos na cobertura.</span></div>
+        <div><b>Presença + tecnologia</b><span>Combinações de equipe presencial com apoio da central 24h, câmeras com IA e controle de acesso digital.</span></div>
+        <div><b>Escala sob controle</b><span>Ciclos como 12x36 e 5x2 montados no sistema, com alerta de folga e descanso mínimo.</span></div>
+        <div><b>Falta coberta na hora</b><span>A falta aparece no painel da central e a supervisão aciona a cobertura do posto.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="hire" id="contratar">
   <div class="wrap">
     <div class="head rv" style="max-width:860px">
@@ -1027,6 +1072,18 @@ html.lit .glow{opacity:1}
   </div>
 </section>
 
+<section class="faq" id="duvidas">
+  <div class="wrap fqw">
+    <div class="rv">
+      <p class="k">Perguntas frequentes</p>
+      <h2 class="abh">Antes de contratar, <em>tire suas dúvidas.</em></h2>
+      <p class="lead" style="margin-top:18px">Não encontrou sua pergunta? O comercial responde pelo WhatsApp.</p>
+      <a class="btn ghost" href="#" data-wa="Olá! Tenho uma dúvida sobre os serviços do Grupo ProRio." style="margin-top:22px">Perguntar no WhatsApp</a>
+    </div>
+    <div class="fql rv"><details class="fq"><summary>E se o vigilante ou porteiro faltar?</summary><p>A falta aparece em tempo real no painel da central. A supervisão aciona a cobertura do posto e tudo fica registrado no relatório do cliente.</p></details><details class="fq"><summary>Quanto custa?</summary><p>O valor depende de quantas pessoas circulam no local, do tamanho da área, dos serviços escolhidos e dos horários de cobertura. Com essas informações, enviamos uma proposta clara, item a item.</p></details><details class="fq"><summary>Quanto tempo leva para começar?</summary><p>Depende do tamanho da operação. Depois do diagnóstico, a proposta já traz o cronograma de implantação, com treinamento da equipe e configuração da tecnologia.</p></details><details class="fq"><summary>Posso contratar só um serviço?</summary><p>Sim. Você escolhe no contrato exatamente os serviços de que precisa, de um único posto a uma operação completa, e pode ampliar quando quiser.</p></details><details class="fq"><summary>Como ficam os dados e as imagens?</summary><p>Reconhecimento facial, imagens e registros são usados apenas para a finalidade contratada, com acesso restrito e tratamento conforme a LGPD.</p></details><details class="fq"><summary>Vocês atendem a minha região?</summary><p>Nossa sede fica na Freguesia, em Jacarepaguá, no Rio de Janeiro. Fale com o comercial pelo WhatsApp para confirmar a cobertura no seu endereço.</p></details><details class="fq"><summary>Consigo acompanhar o serviço?</summary><p>Sim. Ponto, rondas, ocorrências e relatórios ficam no portal do cliente, e você pode receber o resumo da noite por e-mail.</p></details></div>
+  </div>
+</section>
+
 <section class="contact" id="contato">
   <div class="wrap">
     <div class="cbox rv">
@@ -1054,6 +1111,8 @@ html.lit .glow{opacity:1}
   </div>
 </footer>
 
+<a class="fab" href="#" data-wa="Olá! Vim pelo site e quero uma proposta do Grupo ProRio." aria-label="Falar com o comercial pelo WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.6 8.4c.2-.5.5-.5.8-.5h.5c.2 0 .4 0 .5.4l.7 1.6c.1.3 0 .5-.1.6l-.5.6c-.1.2-.2.3 0 .6.6 1 1.4 1.8 2.5 2.4.3.1.4.1.6-.1l.6-.7c.2-.2.3-.2.6-.1l1.6.8c.3.1.4.2.4.4 0 .5-.2 1.2-.8 1.5-.6.4-1.5.5-2.8 0-2.2-.8-3.9-2.6-4.6-4.3-.4-1-.4-2.4 0-3.2z" fill="currentColor"/></svg><span>Pedir proposta</span></a>
+<div class="mbar"><a href="#" data-wa="Olá! Vim pelo site e quero uma proposta do Grupo ProRio."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.6 8.4c.2-.5.5-.5.8-.5h.5c.2 0 .4 0 .5.4l.7 1.6c.1.3 0 .5-.1.6l-.5.6c-.1.2-.2.3 0 .6.6 1 1.4 1.8 2.5 2.4.3.1.4.1.6-.1l.6-.7c.2-.2.3-.2.6-.1l1.6.8c.3.1.4.2.4.4 0 .5-.2 1.2-.8 1.5-.6.4-1.5.5-2.8 0-2.2-.8-3.9-2.6-4.6-4.3-.4-1-.4-2.4 0-3.2z" fill="currentColor"/></svg>Pedir proposta pelo WhatsApp</a></div>
 <dialog id="priv">
   <button class="x" type="button" data-close aria-label="Fechar">✕</button>
   <h3>Política de privacidade</h3>

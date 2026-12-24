@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-DpWe3yztqg7Xid/6Zcrw9QAaQV0lmuVRli9AcCNbZ0A='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-+zjv2VrIivys88Yowo9vqqE7j4x23DXhADcCfyMHROA='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
 <link rel="canonical" href="https://grupoprorio.github.io/">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
@@ -406,6 +406,13 @@ h1,h2,h3,h4,.abh{letter-spacing:-.02em}
 .hk li::before{content:"";position:absolute;left:2px;top:5px;width:12px;height:12px;border-radius:3px;border:1.5px solid var(--gold)}
 .hn{font-size:12.5px;color:var(--mute);margin:10px 0 0}
 @media(max-width:960px){.hg{grid-template-columns:1fr}}
+
+.hkey{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.hkey div{border:1px solid rgba(212,165,55,.55);background:rgba(212,165,55,.1);border-radius:14px;padding:14px 16px}
+.hkey b{display:block;font:700 18px/1.15 'Space Grotesk',sans-serif;color:var(--gold2)}
+.hkey span{display:block;font-size:13px;color:var(--soft);margin-top:4px}
+.hkn{font-size:13.5px;color:var(--tx);margin:12px 0 16px}
+@media(max-width:520px){.hkey{grid-template-columns:1fr}}
 /* platform */
 .plat{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
 .mods{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:34px}
@@ -606,12 +613,13 @@ html.lit .glow{opacity:1}
         <form class="form" id="lead">
           <input id="fn" placeholder="Seu nome" autocomplete="name" required>
           <input id="fe" placeholder="Empresa ou condomínio" autocomplete="organization" required>
-          <select id="fs" class="full" aria-label="Tamanho da operação">
-            <option value="">Tamanho da operação</option>
-            <option>Até 20 colaboradores</option>
-            <option>21 a 100 colaboradores</option>
-            <option>101 a 500 colaboradores</option>
-            <option>Mais de 500 colaboradores</option>
+          <select id="fp" class="full" aria-label="Quantas pessoas circulam no local">
+            <option value="">Quantas pessoas circulam no local?</option>
+            <option>Até 50 pessoas</option><option>51 a 200 pessoas</option><option>201 a 1.000 pessoas</option><option>1.001 a 5.000 pessoas</option><option>Mais de 5.000 pessoas</option>
+          </select>
+          <select id="fa" class="full" aria-label="Tamanho da área">
+            <option value="">Qual o tamanho da área?</option>
+            <option>Até 1.000 m²</option><option>1.000 a 5.000 m²</option><option>5.000 a 20.000 m²</option><option>20.000 a 100.000 m²</option><option>Mais de 100.000 m²</option><option>Não sei informar</option>
           </select>
           <button class="btn pri full" type="submit" style="justify-content:center">Quero controlar isso →</button>
           <p class="lgpd full">Seus dados vão direto para o nosso WhatsApp comercial e são usados só para responder a você. <button type="button" data-priv>Política de privacidade</button>.</p>
@@ -978,17 +986,18 @@ html.lit .glow{opacity:1}
       </div>
       <div class="hcol hq">
         <h3>O que precisamos saber para a sua proposta</h3>
+        <div class="hkey"><div><b>Quantas pessoas</b><span>moradores, funcionários ou público do evento</span></div><div><b>Tamanho da área</b><span>em m², número de blocos, acessos ou pavimentos</span></div></div>
+        <p class="hkn">Com esses dois números já indicamos o serviço certo e uma faixa de investimento.</p>
         <ul class="hk">
           <li>Tipo de local: condomínio, empresa, indústria, evento, escola ou outro</li>
           <li>Endereço ou bairro</li>
-          <li>Tamanho: unidades, área construída ou público esperado</li>
           <li>Serviços de interesse</li>
           <li>Horários e dias de cobertura, inclusive se é 24h</li>
           <li>Tecnologia que já existe: câmeras, portaria, controle de acesso</li>
           <li>Principais preocupações ou ocorrências recentes</li>
           <li>Prazo para começar</li>
         </ul>
-        <a class="btn pri" href="#" data-wa="Olá! Quero uma proposta do Grupo ProRio.&#10;Tipo de local:&#10;Endereço / bairro:&#10;Tamanho (unidades, área ou público):&#10;Serviços de interesse:&#10;Horários e dias de cobertura:&#10;Tecnologia que já existe no local:&#10;Principais preocupações ou ocorrências recentes:&#10;Prazo para começar:&#10;Nome e telefone do responsável:" style="margin-top:22px">Pedir proposta pelo WhatsApp</a>
+        <a class="btn pri" href="#" data-wa="Olá! Quero uma proposta do Grupo ProRio.&#10;Quantas pessoas circulam no local:&#10;Tamanho da área (m², blocos ou acessos):&#10;Tipo de local:&#10;Endereço / bairro:&#10;Serviços de interesse:&#10;Horários e dias de cobertura:&#10;Tecnologia que já existe no local:&#10;Principais preocupações ou ocorrências recentes:&#10;Prazo para começar:&#10;Nome e telefone do responsável:" style="margin-top:22px">Pedir proposta pelo WhatsApp</a>
         <p class="hn">A mensagem já abre com esses tópicos. É só completar e enviar.</p>
       </div>
     </div>
@@ -1055,7 +1064,7 @@ ITEMS.forEach(([id,t,,who])=>{const b=document.createElement('button');b.type='b
 chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const id=b.dataset.id;if(sel.has(id))sel.delete(id);else sel.add(id);b.setAttribute('aria-pressed',sel.has(id));render()});
 function render(){picked.textContent='';ITEMS.filter(i=>sel.has(i[0])).forEach(([id,t,d,who])=>{const li=document.createElement('li');if(who==='h')li.className='h';const i=document.createElement('i');const dv=document.createElement('div');const b=document.createElement('b');b.textContent=t;const tg=document.createElement('span');tg.textContent=LBL[who];b.appendChild(tg);const p=document.createElement('p');p.textContent=d;dv.append(b,p);li.append(i,dv);picked.appendChild(li)});cnt.textContent=sel.size;cntl.textContent=sel.size===1?'frente selecionada, em um só painel':(sel.size?'frentes selecionadas, em um só painel':'frentes selecionadas');empty.hidden=sel.size>0}
 function openWA(msg){window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank','noopener')}
-document.getElementById('lead').addEventListener('submit',e=>{e.preventDefault();const n=document.getElementById('fn').value.trim(),em=document.getElementById('fe').value.trim(),sz=document.getElementById('fs').value;const list=ITEMS.filter(i=>sel.has(i[0])).map(i=>'• '+i[1]).join('\n');openWA('Olá! Fiz o diagnóstico no site do Grupo ProRio.\n\nNome: '+n+'\nEmpresa: '+em+(sz?'\nTamanho: '+sz:'')+'\n\nQuero controlar:\n'+(list||'• Ainda não sei, quero orientação'))});
+document.getElementById('lead').addEventListener('submit',e=>{e.preventDefault();const n=document.getElementById('fn').value.trim(),em=document.getElementById('fe').value.trim(),pp=document.getElementById('fp').value,ar=document.getElementById('fa').value;const list=ITEMS.filter(i=>sel.has(i[0])).map(i=>'• '+i[1]).join('\n');openWA('Olá! Fiz o diagnóstico no site do Grupo ProRio.\n\nNome: '+n+'\nEmpresa: '+em+(pp?'\nPessoas no local: '+pp:'')+(ar?'\nÁrea: '+ar:'')+'\n\nQuero controlar:\n'+(list||'• Ainda não sei, quero orientação'))});
 document.querySelectorAll('[data-wa]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();openWA(a.dataset.wa)}));
 const dlg=document.getElementById('priv');
 document.querySelectorAll('[data-priv]').forEach(b=>b.addEventListener('click',()=>dlg.showModal()));

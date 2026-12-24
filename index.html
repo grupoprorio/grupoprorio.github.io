@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-+zjv2VrIivys88Yowo9vqqE7j4x23DXhADcCfyMHROA='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-+qoKjhopnwmH+EAr7jhS2U20lMgmuENczmLuWbBcgVc='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
 <link rel="canonical" href="https://grupoprorio.github.io/">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
@@ -514,6 +514,21 @@ h1,h2,h3,h4,.abh{letter-spacing:-.02em}
 .svc{display:flex;flex-wrap:wrap;gap:10px}
 .svc span{padding:12px 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:14px;font-weight:500;color:var(--soft)}
 .team{margin-top:40px;border-radius:var(--r);overflow:hidden;border:1px solid var(--line)}
+.team{position:relative}
+.team img{display:block;width:100%}
+.hs{position:absolute;top:0;bottom:0;display:block;cursor:pointer}
+.hs i{position:absolute;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 0 rgba(212,165,55,.7);animation:hsp 2.2s infinite}
+.hs b{position:absolute;transform:translate(-50%,-150%);white-space:nowrap;font:600 12px/1 Inter,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#07080a;background:var(--gold2);padding:7px 10px;border-radius:999px;opacity:0;transition:.25s;pointer-events:none}
+.hs:hover,.hs:focus-visible{background:linear-gradient(180deg,transparent,rgba(212,165,55,.10))}
+.hs:hover b,.hs:focus-visible b{opacity:1;transform:translate(-50%,-190%)}
+@keyframes hsp{70%{box-shadow:0 0 0 14px rgba(212,165,55,0)}100%{box-shadow:0 0 0 0 rgba(212,165,55,0)}}
+.tmh{margin-top:12px;font-size:13px;color:var(--mut,#9aa0a6);text-align:center}
+.flash{animation:flash 1.8s ease}
+@keyframes flash{0%,100%{box-shadow:0 0 0 0 rgba(212,165,55,0)}25%{box-shadow:0 0 0 3px rgba(212,165,55,.9),0 0 40px rgba(212,165,55,.35)}}
+@media (hover:none){.hs b{opacity:.92;transform:translate(-50%,-170%);font-size:10px;padding:5px 7px}}
+@media (max-width:600px){.hs b{display:none}}
+@media (prefers-reduced-motion:reduce){.hs i,.flash{animation:none}}
+
 /* method */
 .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0;border-top:1px solid var(--line)}
 .step{padding:30px 22px 0 0}
@@ -920,11 +935,11 @@ html.lit .glow{opacity:1}
       <h2>Pessoas, processos e tecnologia <em>no mesmo modelo.</em></h2>
     </div>
     <div class="sols">
-      <article class="sol rv"><div class="ph"><img src="portaria.jpg" alt="Portaria com totem de reconhecimento facial" loading="lazy"></div><div class="tx"><h3>Portarias inteligentes</h3><p>Controle de acesso de visitantes, prestadores e veículos com integração entre pessoas, sistemas e dados.</p><ul><li>Reconhecimento facial</li><li>QR Code</li><li>Cadastro antecipado</li><li>Leitura de placas</li></ul></div></article>
+      <article class="sol rv" id="sol-portaria"><div class="ph"><img src="portaria.jpg" alt="Portaria com totem de reconhecimento facial" loading="lazy"></div><div class="tx"><h3>Portarias inteligentes</h3><p>Controle de acesso de visitantes, prestadores e veículos com integração entre pessoas, sistemas e dados.</p><ul><li>Reconhecimento facial</li><li>QR Code</li><li>Cadastro antecipado</li><li>Leitura de placas</li></ul></div></article>
       <article class="sol rv"><div class="ph"><img src="central.jpg" alt="Central de monitoramento com telões" loading="lazy"></div><div class="tx"><h3>Centro de monitoramento 24h</h3><p>Operação conectada em tempo real, com detecção por IA, escalonamento de alertas e registro de cada ocorrência.</p><ul><li>IA para eventos</li><li>Protocolos de resposta</li><li>Relatórios automáticos</li></ul></div></article>
       <article class="sol rv"><div class="ph"><img src="eventos.jpg" alt="Supervisora uniformizada em evento" loading="lazy"></div><div class="tx"><h3>Eventos</h3><p>Equipes treinadas, controle de fluxo e tecnologia integrada: confirmação pelo celular, entrada pelo rosto e fatura só de quem compareceu.</p><ul><li>Controle de acesso</li><li>Entrada facial</li><li>Detectores de metais</li></ul></div></article>
       <article class="sol np rv"><div class="tx"><h3>Segurança de pessoas e patrimônio</h3><p>Vigilância, rondas eletrônicas, CFTV integrado, análise de risco e pronta resposta, com indicadores para cada posto.</p><ul><li>Vigilância</li><li>Rondas</li><li>CFTV</li><li>Análise de risco</li><li>Segurança pessoal</li></ul></div></article>
-      <article class="sol np rv"><div class="tx"><h3>Facilities 4.0</h3><p>Limpeza, conservação, recepção, zeladoria e manutenção com auditoria por aplicativo e acompanhamento de SLA.</p><ul><li>Limpeza especializada</li><li>Recepção</li><li>Zeladoria</li><li>Manutenção predial</li></ul></div></article>
+      <article class="sol np rv" id="sol-facilities"><div class="tx"><h3>Facilities 4.0</h3><p>Limpeza, conservação, recepção, zeladoria e manutenção com auditoria por aplicativo e acompanhamento de SLA.</p><ul><li>Limpeza especializada</li><li>Recepção</li><li>Zeladoria</li><li>Manutenção predial</li></ul></div></article>
       <article class="sol np rv"><div class="tx"><h3>Locação de equipamentos</h3><p>Drones, câmeras térmicas, bodycams e pórticos detectores de metais para eventos e escolas, com alerta sonoro e luminoso, contagem de passagens e operação assistida.</p><ul><li>Drones</li><li>Câmeras térmicas</li><li>Bodycams</li><li>Pórticos detectores</li></ul></div></article>
     </div>
   </div>
@@ -977,7 +992,7 @@ html.lit .glow{opacity:1}
     <div class="svc rv">
       <span>Porteiros e vigias</span><span>Auxiliar de serviços gerais</span><span>Controle de acesso</span><span>Apoio ao público</span><span>Recepção</span><span>Manutenção predial</span><span>Operador de CFTV</span><span>Staff de produção</span><span>Jardinagem e paisagismo</span><span>Limpeza especializada</span><span>Apoio logístico</span><span>Orientadores de áreas</span><span>Vigilância e segurança</span><span>Supervisão 24h</span><span>Segurança pessoal (VSPP)</span><span>Análise de risco</span><span>Sistemas de segurança</span><span>Limpeza e conservação</span><span>Zeladoria</span><span>Auxiliar administrativo</span><span>Guardião de piscina</span><span>Eventos e supervisão</span>
     </div>
-    <div class="team rv"><img src="equipe.jpg" alt="Profissionais uniformizados do Grupo ProRio" loading="lazy"></div>
+    <div class="team rv"><img src="equipe.jpg" alt="Profissionais uniformizados do Grupo ProRio" loading="lazy"><a class="hs" href="#ronda" style="left:1%;width:24%" aria-label="Vigilância: ver serviço"><i style="left:62.5%;top:44%"></i><b style="left:62.5%;top:44%">Vigilância</b></a><a class="hs" href="#sol-facilities" style="left:25%;width:13.5%" aria-label="Manutenção: ver serviço"><i style="left:81.5%;top:40%"></i><b style="left:81.5%;top:40%">Manutenção</b></a><a class="hs" href="#sol-portaria" style="left:39%;width:23%" aria-label="Recepção e acesso: ver serviço"><i style="left:52.2%;top:60%"></i><b style="left:52.2%;top:60%">Recepção e acesso</b></a><a class="hs" href="#sol-facilities" style="left:62.5%;width:11%" aria-label="Limpeza: ver serviço"><i style="left:31.8%;top:45%"></i><b style="left:31.8%;top:45%">Limpeza</b></a><a class="hs" href="#plataforma" style="left:74%;width:25%" aria-label="Gestão e tecnologia: ver serviço"><i style="left:52.0%;top:42%"></i><b style="left:52.0%;top:42%">Gestão e tecnologia</b></a></div><p class="tmh">Toque em um profissional para conhecer o serviço.</p>
   </div>
 </section>
 
@@ -1234,6 +1249,7 @@ R.addEventListener('input',()=>{pauseT=performance.now()+6000;render(+R.value)})
 render(1320);
 if(RM){return}
 new IntersectionObserver(es=>es.forEach(e=>{vis=e.isIntersecting;if(vis&&!raf){lastTs=0;raf=requestAnimationFrame(loop)}}),{threshold:.15}).observe(svg)})();
+document.querySelectorAll(".hs").forEach(function(a){a.addEventListener("click",function(){var t=document.querySelector(a.getAttribute("href"));if(!t)return;setTimeout(function(){t.classList.remove("flash");void t.offsetWidth;t.classList.add("flash");setTimeout(function(){t.classList.remove("flash")},1900)},650)})});
 </script>
 </body>
 </html>

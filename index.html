@@ -329,6 +329,29 @@ h1,h2,h3,h4,.abh{letter-spacing:-.02em}
 .evf span{color:var(--soft)}.evf span b{display:block;color:var(--tx);font-weight:600;font-size:13.5px}
 @media(max-width:960px){.ev{grid-template-columns:1fr}}
 @media(max-width:520px){.evk{grid-template-columns:1fr 1fr}.evk div:last-child{grid-column:1/-1}}
+
+/* águia */
+.seal{position:relative;perspective:1100px}
+.seal img{display:block;width:100%;height:auto}
+.sh{position:relative;transform-style:preserve-3d;transform-origin:45% 55%;animation:head 11s cubic-bezier(.45,0,.2,1) infinite;will-change:transform}
+.eye{position:absolute;inset:0;-webkit-mask:url(eye.png) center/100% 100% no-repeat;mask:url(eye.png) center/100% 100% no-repeat;background:#f0cf7a;transform-origin:47% 37%;animation:eyec 11s linear infinite,blink 11s linear infinite}
+.eye.eg{filter:blur(6px);opacity:.9;mix-blend-mode:screen}
+@keyframes head{
+ 0%,6%{transform:rotateY(0) rotateZ(0) translate3d(0,0,0)}
+ 16%,30%{transform:rotateY(-16deg) rotateZ(-3deg) translate3d(-8px,2px,0)}
+ 42%,54%{transform:rotateY(12deg) rotateZ(2deg) translate3d(6px,-2px,0)}
+ 66%,82%{transform:rotateY(-2deg) rotateX(7deg) rotateZ(0) translate3d(0,4px,0)}
+ 92%,100%{transform:rotateY(0) rotateZ(0) translate3d(0,0,0)}}
+@keyframes eyec{
+ 0%,8%{background:#f0cf7a}
+ 16%,30%{background:#2cc7e8}
+ 38%{background:#f0cf7a}
+ 44%,54%{background:#ffffff}
+ 62%{background:#f0cf7a}
+ 68%,80%{background:#ff4d3d}
+ 90%,100%{background:#f0cf7a}}
+@keyframes blink{0%,86%,90%,100%{transform:scaleY(1)}88%{transform:scaleY(.08)}}
+@media (hover:none),(prefers-reduced-motion:reduce){.sh,.eye{animation:none}}
 /* platform */
 .plat{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
 .mods{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:34px}
@@ -474,7 +497,7 @@ html.lit .glow{opacity:1}
         <div><b>360°</b><span>Segurança, facilities e dados</span></div>
       </div>
     </div>
-    <img class="seal" id="seal" src="eagle.png" alt="" aria-hidden="true" width="373" height="381">
+    <div class="seal" id="seal" aria-hidden="true"><div class="sh"><img src="eagle.png" alt="" width="373" height="381"><span class="eye"></span><span class="eye eg"></span></div></div>
   </div>
 </header>
 

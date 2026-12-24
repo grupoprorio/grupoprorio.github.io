@@ -109,7 +109,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px
 .mvv>div{border:1px solid var(--line);border-radius:16px;padding:28px;background:var(--card)}
 .mvv span{font:700 12px/1 'Space Grotesk',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
 .mvv p{font-size:14px;color:var(--soft);margin-top:10px}
-.vl{margin:10px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}.vl li{font-size:14.5px;color:var(--soft);padding-left:14px;position:relative;line-height:1.45}.vl li b{color:var(--tx);font-weight:700}.mq{font:600 21px/1.4 'Space Grotesk',sans-serif!important;color:var(--tx)!important;letter-spacing:.005em}
+.vl{margin:10px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}.vl li{font-size:14.5px;color:var(--soft);padding-left:14px;position:relative;line-height:1.45}.vl li b{color:var(--tx);font-weight:700}.vi{font-size:14px;color:var(--soft);margin:10px 0 0}.mq{font:600 21px/1.4 'Space Grotesk',sans-serif!important;color:var(--tx)!important;letter-spacing:.005em}
 .vl li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;border-radius:50%;background:var(--gold)}
 .mkt{position:sticky;top:100px;border:1px solid #263040;border-radius:22px;padding:28px;background:radial-gradient(500px 300px at 100% 0%,rgba(44,199,232,.08),transparent 60%),var(--card);display:flex;flex-direction:column;gap:2px}
 .mkt>.k{margin-bottom:14px}
@@ -389,6 +389,23 @@ h1,h2,h3,h4,.abh{letter-spacing:-.02em}
 .thb[aria-pressed=true]{background:#e5533d;border-color:#e5533d}
 @media(prefers-reduced-motion:reduce){.thud b{animation:none}}
 @media(max-width:640px){.thb{right:14px;top:14px;padding:9px 12px;font-size:10.5px}}
+
+/* contratar */
+.hire{border-top:1px solid var(--line)}
+.hg{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:36px}
+.hcol{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:30px}
+.hcol h3{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:0 0 18px}
+.hl{list-style:none;counter-reset:h;padding:0;margin:0;display:flex;flex-direction:column;gap:14px}
+.hl li{counter-increment:h;position:relative;padding-left:44px}
+.hl li::before{content:counter(h);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--gold);display:grid;place-items:center;font:700 13px/1 'Space Grotesk',sans-serif;color:var(--gold2)}
+.hl b{display:block;font:700 16px/1.25 'Space Grotesk',sans-serif}
+.hl span{display:block;font-size:14px;color:var(--soft);margin-top:3px}
+.hq{border-color:rgba(212,165,55,.45);background:linear-gradient(180deg,rgba(212,165,55,.07),transparent 60%),var(--card)}
+.hk{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px}
+.hk li{position:relative;padding-left:26px;font-size:14.5px;color:var(--soft)}
+.hk li::before{content:"";position:absolute;left:2px;top:5px;width:12px;height:12px;border-radius:3px;border:1.5px solid var(--gold)}
+.hn{font-size:12.5px;color:var(--mute);margin:10px 0 0}
+@media(max-width:960px){.hg{grid-template-columns:1fr}}
 /* platform */
 .plat{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
 .mods{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:34px}
@@ -639,9 +656,9 @@ html.lit .glow{opacity:1}
   </div>
   <div class="wrap">
       <div class="mvv rv">
-        <div><span>Missão</span><p class="mq">Proteger aquilo que realmente importa: a vida humana e o seu patrimônio.</p></div>
-        <div><span>Visão</span><p class="mq">Redefinir a segurança privada: discreta na presença, precisa na resposta, transparente nos resultados.</p></div>
-        <div><span>Valores</span><ul class="vl"><li><b>Vida em primeiro lugar.</b> Nenhum bem vale mais que uma pessoa.</li><li><b>Integridade.</b> Fazemos o que dizemos, mesmo quando ninguém está olhando.</li><li><b>Discrição.</b> Proteção eficaz não precisa de alarde.</li><li><b>Precisão.</b> Cada ação planejada, registrada e comprovada.</li><li><b>Evolução.</b> Pessoas e tecnologia sempre um passo à frente do risco.</li></ul></div>
+        <div><span>Missão</span><p class="mq">Simplificar a gestão do condomínio com soluções em facilities de alto nível técnico e olhar inovador.</p></div>
+        <div><span>Visão</span><p class="mq">Ser referência nacional em serviços terceirizados para condomínios, levando eficiência, segurança e bem-estar a cada empreendimento.</p></div>
+        <div><span>Valores</span><p class="vi">Entregar soluções em que o cliente pode confiar: ágeis, consistentes e feitas do jeito certo.</p><ul class="vl"><li><b>Integridade.</b> Agir certo, mesmo quando ninguém está vendo.</li><li><b>Excelência.</b> Fazer bem feito, do primeiro ao último detalhe.</li><li><b>Responsabilidade.</b> Assumir o compromisso com cada pessoa e cada posto.</li><li><b>Segurança.</b> Proteger pessoas e patrimônio em tudo o que fazemos.</li><li><b>Inovação.</b> Usar tecnologia para facilitar a rotina do cliente.</li><li><b>Profissionalismo.</b> Postura, preparo e respeito em todas as situações.</li><li><b>Colaboração.</b> Trabalhar junto com o cliente e entre as equipes.</li><li><b>Sustentabilidade.</b> Cuidar dos recursos e do ambiente onde atuamos.</li></ul></div>
       </div>
   </div>
 </section>
@@ -901,7 +918,7 @@ html.lit .glow{opacity:1}
       <h2>A base operacional que <em>a tecnologia potencializa.</em></h2>
     </div>
     <div class="svc rv">
-      <span>Vigilância e segurança</span><span>Supervisão 24h</span><span>Operador de CFTV</span><span>Porteiros e vigias</span><span>Segurança pessoal (VSPP)</span><span>Análise de risco</span><span>Sistemas de segurança</span><span>Limpeza e conservação</span><span>Limpeza especializada</span><span>Auxiliar de serviços gerais</span><span>Zeladoria</span><span>Recepção</span><span>Manutenção predial</span><span>Auxiliar administrativo</span><span>Jardinagem</span><span>Guardião de piscina</span><span>Eventos e supervisão</span>
+      <span>Porteiros e vigias</span><span>Auxiliar de serviços gerais</span><span>Controle de acesso</span><span>Apoio ao público</span><span>Recepção</span><span>Manutenção predial</span><span>Operador de CFTV</span><span>Staff de produção</span><span>Jardinagem e paisagismo</span><span>Limpeza especializada</span><span>Apoio logístico</span><span>Orientadores de áreas</span><span>Vigilância e segurança</span><span>Supervisão 24h</span><span>Segurança pessoal (VSPP)</span><span>Análise de risco</span><span>Sistemas de segurança</span><span>Limpeza e conservação</span><span>Zeladoria</span><span>Auxiliar administrativo</span><span>Guardião de piscina</span><span>Eventos e supervisão</span>
     </div>
     <div class="team rv"><img src="equipe.jpg" alt="Profissionais uniformizados do Grupo ProRio" loading="lazy"></div>
   </div>
@@ -942,6 +959,42 @@ html.lit .glow{opacity:1}
   </div>
 </section>
 
+<section class="hire" id="contratar">
+  <div class="wrap">
+    <div class="head rv" style="max-width:860px">
+      <p class="k">Como contratar</p>
+      <h2>Contratar a ProRio é simples. <em>E transparente do início ao fim.</em></h2>
+    </div>
+    <div class="hg rv">
+      <div class="hcol">
+        <h3>O que você enxerga com a ProRio</h3>
+        <ol class="hl">
+          <li><b>Diagnóstico sem custo</b><span>Visita técnica para entender o local, os riscos e a rotina antes de qualquer proposta.</span></li>
+          <li><b>Proposta clara</b><span>Escopo, postos, horários, equipe e tecnologia descritos item a item, sem letras miúdas.</span></li>
+          <li><b>Contrato sem surpresas</b><span>Responsabilidades, prazos e indicadores de qualidade definidos no contrato.</span></li>
+          <li><b>Implantação acompanhada</b><span>Treinamento da equipe, configuração da tecnologia e um supervisor de referência para você.</span></li>
+          <li><b>Resultado visível</b><span>Ponto, rondas, ocorrências e relatórios no portal do cliente, todos os meses.</span></li>
+        </ol>
+      </div>
+      <div class="hcol hq">
+        <h3>O que precisamos saber para a sua proposta</h3>
+        <ul class="hk">
+          <li>Tipo de local: condomínio, empresa, indústria, evento, escola ou outro</li>
+          <li>Endereço ou bairro</li>
+          <li>Tamanho: unidades, área construída ou público esperado</li>
+          <li>Serviços de interesse</li>
+          <li>Horários e dias de cobertura, inclusive se é 24h</li>
+          <li>Tecnologia que já existe: câmeras, portaria, controle de acesso</li>
+          <li>Principais preocupações ou ocorrências recentes</li>
+          <li>Prazo para começar</li>
+        </ul>
+        <a class="btn pri" href="#" data-wa="Olá! Quero uma proposta do Grupo ProRio.&#10;Tipo de local:&#10;Endereço / bairro:&#10;Tamanho (unidades, área ou público):&#10;Serviços de interesse:&#10;Horários e dias de cobertura:&#10;Tecnologia que já existe no local:&#10;Principais preocupações ou ocorrências recentes:&#10;Prazo para começar:&#10;Nome e telefone do responsável:" style="margin-top:22px">Pedir proposta pelo WhatsApp</a>
+        <p class="hn">A mensagem já abre com esses tópicos. É só completar e enviar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="contact" id="contato">
   <div class="wrap">
     <div class="cbox rv">
@@ -953,6 +1006,7 @@ html.lit .glow{opacity:1}
       </div>
       <div class="chans">
         <a href="#" data-wa="Olá! Vim pelo site e quero falar com o comercial do Grupo ProRio."><span><small>Grupo ProRio · comercial</small><b>+55 21 99927-3164</b></span><em>WhatsApp →</em></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Estrada+do+Gabinal+957+Freguesia+Rio+de+Janeiro+RJ+22750-008" target="_blank" rel="noopener noreferrer"><span><small>Endereço</small><b>Estrada do Gabinal, 957 · Freguesia, Rio de Janeiro</b></span><em>Ver no mapa →</em></a>
         <a href="https://www.grupoprorio.com.br" target="_blank" rel="noopener noreferrer"><span><small>Site institucional</small><b>grupoprorio.com.br</b></span><em>Acessar →</em></a>
         <a href="https://www.instagram.com/grupoprorio/" target="_blank" rel="noopener noreferrer"><span><small>Instagram</small><b>@grupoprorio</b></span><em>Seguir →</em></a>
       </div>
@@ -963,7 +1017,7 @@ html.lit .glow{opacity:1}
 <footer>
   <div class="wrap">
     <img src="logo.png" alt="Grupo ProRio" width="600" height="234">
-    <span>© 2026 Grupo ProRio · Plataforma operacional em parceria com Horus Control · <button type="button" data-priv>Política de privacidade</button></span>
+    <span>© 2026 Grupo ProRio · Estrada do Gabinal, 957 · Freguesia (Jacarepaguá) · Rio de Janeiro, RJ · CEP 22750-008 · Plataforma operacional em parceria com Horus Control · <button type="button" data-priv>Política de privacidade</button></span>
     <span>Site por <a href="https://allteck-infra.github.io/" target="_blank" rel="noopener noreferrer">Ellison Diniz | Allteck Infra</a></span>
   </div>
 </footer>

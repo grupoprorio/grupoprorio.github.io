@@ -16,6 +16,7 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 html,body{overflow-x:hidden}
+html,body{overflow-x:clip}
 body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
 a{color:inherit}
@@ -48,7 +49,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px
 .navcta{padding:12px 20px;font-size:12px}
 @media(max-width:1040px){.links a:not(.btn){display:none}}
 /* hero */
-.hero{min-height:100vh;display:flex;align-items:center;padding:140px 0 90px;overflow:hidden}
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;padding:140px 0 90px;overflow:hidden}
 .hero .bg{position:absolute;inset:0;background:url(hero.jpg) center/cover;opacity:.55;transform:scale(1.06)}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,8,10,.97) 0%,rgba(7,8,10,.82) 45%,rgba(7,8,10,.35) 100%),linear-gradient(0deg,var(--bg) 0%,transparent 30%)}
 .hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}

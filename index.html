@@ -6,8 +6,8 @@
 <link rel="canonical" href="https://grupoprorio.github.io/">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>Grupo ProRio · Segurança patrimonial com inteligência operacional</title>
-<meta name="description" content="Grupo ProRio: segurança patrimonial, facilities e tecnologia integrada em um só contrato. Ponto, escalas, rondas, portaria, eventos, folha e faturamento conectados em um só painel.">
+<title>Grupo ProRio · Proteção de pessoas e patrimônios</title>
+<meta name="description" content="Grupo ProRio: proteção de pessoas e patrimônios, facilities e tecnologia integrada em um só contrato. Ponto, escalas, rondas, portaria, eventos, folha e faturamento conectados em um só painel.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -305,6 +305,30 @@ h1,h2,h3,h4,.abh{letter-spacing:-.02em}
 .pbadge{display:inline-block;margin-bottom:16px;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#111;font:700 11px/1 'Space Grotesk',sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:8px 12px;border-radius:99px}
 .pnote{grid-column:1/-1;margin:4px 0 0;font-size:12.5px;color:var(--mute)}
 .tr li.cx{color:var(--gold2)}.tr li.cx b{color:var(--gold2)}
+
+/* eventos */
+.evt{background:radial-gradient(800px 400px at 85% 30%,rgba(212,165,55,.07),transparent 60%),var(--bg);border-bottom:1px solid var(--line)}
+.ev{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.evs{list-style:none;padding:0;margin:26px 0 0;display:flex;flex-direction:column;gap:12px}
+.evs li{display:flex;gap:14px;align-items:flex-start}
+.evs i{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--gold);color:var(--gold2);font:700 13px/1 'Space Grotesk',sans-serif;font-style:normal}
+.evs b{display:block;font:700 16px/1.2 'Space Grotesk',sans-serif}
+.evs span{display:block;font-size:14px;color:var(--soft);margin-top:3px}
+.evp{background:var(--card);border:1px solid #2a2f38;border-radius:22px;padding:22px;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.evp .top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:14px}
+.evp .top b{font:700 12px/1 'Space Grotesk',sans-serif;letter-spacing:.12em}
+.evk{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.evk div{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:14px}
+.evk span{font-size:12px;color:var(--mute)}
+.evk b{display:block;font:700 24px/1.1 'Space Grotesk',sans-serif;margin-top:6px}
+.evk small{font-size:12px;color:var(--mute);font-weight:500}
+.evf{margin-top:14px;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.evf div{display:grid;grid-template-columns:52px 1fr auto;gap:12px;align-items:center;padding:11px 14px;border-bottom:1px solid var(--line);font-size:13px}
+.evf div:last-child{border-bottom:0}
+.evf time{color:var(--mute);font-variant-numeric:tabular-nums}
+.evf span{color:var(--soft)}.evf span b{display:block;color:var(--tx);font-weight:600;font-size:13.5px}
+@media(max-width:960px){.ev{grid-template-columns:1fr}}
+@media(max-width:520px){.evk{grid-template-columns:1fr 1fr}.evk div:last-child{grid-column:1/-1}}
 /* platform */
 .plat{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
 .mods{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:34px}
@@ -490,8 +514,8 @@ html.lit .glow{opacity:1}
   <div class="wrap ab">
     <div class="rv">
       <p class="k">Quem somos</p>
-      <h2 class="abh">Segurança patrimonial com <em>inteligência operacional.</em></h2>
-      <p class="lead" style="margin-top:22px">O Grupo ProRio atua em segurança patrimonial privada, facilities e gestão operacional para condomínios, empresas, indústrias e instituições.</p>
+      <h2 class="abh">Somos o Grupo ProRio. <em>Agentes que protegem.</em></h2>
+      <p class="lead" style="margin-top:22px">Uma empresa de segurança privada, facilities e gestão operacional, formada por profissionais preparados, com experiência de campo e compromisso com quem confia a sua segurança a nós. Cuidamos de condomínios, empresas, indústrias e instituições e, acima de tudo, de quem vive, trabalha e circula nesses lugares: moradores, colaboradores, clientes, visitantes e as próprias famílias de quem nos contrata.</p>
       <div class="abtx">
         <p>Nossa base é a operação de todos os dias: vigilância, portaria, supervisão, limpeza e conservação executadas por equipes treinadas, com processos definidos e acompanhamento 24 horas.</p>
         <p>Mas o mercado mudou. O cliente não quer mais apenas pessoas no posto: quer saber, em tempo real, quem chegou, se a ronda foi feita, o que aconteceu e quanto isso custou. Por isso a ProRio deixou de ser só fornecedora de mão de obra e passou a entregar <b>operações mais seguras, eficientes e inteligentes</b>.</p>
@@ -504,7 +528,7 @@ html.lit .glow{opacity:1}
     </div>
     <aside class="mkt rv" aria-label="O que exigir de quem protege você">
       <p class="k c">O que exigir de quem protege você</p>
-      <div class="st"><b>PF</b><p>Empresa autorizada pela Polícia Federal e em dia com o novo Estatuto da Segurança Privada (Decreto 13.012/2026). Na ProRio, os documentos da PF e o curso de cada vigilante são monitorados com alerta de vencimento.</p><small>Exigência legal</small></div>
+      <div class="st"><b>PF</b><p>Empresa autorizada pela Polícia Federal e em dia com o novo Estatuto da Segurança Privada (Decreto 13.012/2026).</p><small>Exigência legal</small></div>
       <div class="st"><b>24h</b><p>Alguém olhando de verdade: câmera sem operador e ronda sem registro não protegem nem provam nada.</p><small>Prática de mercado</small></div>
       <div class="st"><b>+47%</b><p>em dois anos no uso de reconhecimento facial em condomínios: acesso rápido e registrado, sem cartão ou chaveiro que possa ser emprestado, perdido ou clonado.</p><small>Abese</small></div>
       <div class="need">
@@ -658,6 +682,36 @@ html.lit .glow{opacity:1}
   </div>
 </section>
 
+<section class="evt" id="eventos">
+  <div class="wrap ev">
+    <div class="rv">
+      <p class="k">Eventos</p>
+      <h2 class="abh">Cada pessoa identificada. <em>Cada entrada registrada.</em></h2>
+      <p class="lead" style="margin-top:20px">Em um evento, segurança é saber exatamente quem está lá dentro. Do convite ao relatório final, cada convidado, profissional e fornecedor é identificado: quem é, que credencial tem, por qual portão entrou e a que horas.</p>
+      <ol class="evs">
+        <li><i>1</i><div><b>Antes</b><span>Confirmação pelo celular e cadastro do rosto: a credencial já chega pronta.</span></div></li>
+        <li><i>2</i><div><b>Na entrada</b><span>Reconhecimento facial ou QR Code, e pórticos detectores de metais com contagem de passagens.</span></div></li>
+        <li><i>3</i><div><b>Durante</b><span>A central vê em tempo real quantas pessoas estão no evento, por portão e por tipo de credencial.</span></div></li>
+        <li><i>4</i><div><b>Depois</b><span>Relatório completo do público e da equipe, com fatura só de quem trabalhou.</span></div></li>
+      </ol>
+    </div>
+    <div class="rv">
+      <div class="evp" role="img" aria-label="Tela ilustrativa do controle de acesso de um evento">
+        <div class="top"><b>CONTROLE DE ACESSO · EVENTO</b><span class="live">Ao vivo</span></div>
+        <div class="evk"><div><span>Presentes</span><b>1.240<small>/1.500</small></b></div><div><span>Equipe em serviço</span><b>86</b></div><div><span>Passagens no pórtico</span><b>2.318</b></div></div>
+        <div class="evf">
+          <div><time>21:14</time><span><b>Convidado · VIP</b>Portão 2 · facial confirmado</span><em class="tag ok">Entrada</em></div>
+          <div><time>21:15</time><span><b>Equipe · Segurança</b>Portão 1 · ponto registrado</span><em class="tag">Equipe</em></div>
+          <div><time>21:15</time><span><b>Pórtico 1</b>Alerta de metal · conferência discreta</span><em class="tag g">Alerta</em></div>
+          <div><time>21:16</time><span><b>Fornecedor · Bar</b>Portão de serviço · QR Code</span><em class="tag ok">Entrada</em></div>
+          <div><time>21:17</time><span><b>Convidado · Pista</b>Portão 3 · facial confirmado</span><em class="tag ok">Entrada</em></div>
+        </div>
+      </div>
+      <p class="note">Tela ilustrativa, com dados fictícios. Dados usados apenas para o controle de acesso do evento, conforme a LGPD.</p>
+    </div>
+  </div>
+</section>
+
 <section id="plataforma">
   <div class="wrap plat">
     <div class="rv">
@@ -701,7 +755,7 @@ html.lit .glow{opacity:1}
       <article class="sol rv"><div class="ph"><img src="portaria.jpg" alt="Portaria com totem de reconhecimento facial" loading="lazy"></div><div class="tx"><h3>Portarias inteligentes</h3><p>Controle de acesso de visitantes, prestadores e veículos com integração entre pessoas, sistemas e dados.</p><ul><li>Reconhecimento facial</li><li>QR Code</li><li>Cadastro antecipado</li><li>Leitura de placas</li></ul></div></article>
       <article class="sol rv"><div class="ph"><img src="central.jpg" alt="Central de monitoramento com telões" loading="lazy"></div><div class="tx"><h3>Centro de monitoramento 24h</h3><p>Operação conectada em tempo real, com detecção por IA, escalonamento de alertas e registro de cada ocorrência.</p><ul><li>IA para eventos</li><li>Protocolos de resposta</li><li>Relatórios automáticos</li></ul></div></article>
       <article class="sol rv"><div class="ph"><img src="eventos.jpg" alt="Supervisora uniformizada em evento" loading="lazy"></div><div class="tx"><h3>Eventos</h3><p>Equipes treinadas, controle de fluxo e tecnologia integrada: confirmação pelo celular, entrada pelo rosto e fatura só de quem compareceu.</p><ul><li>Controle de acesso</li><li>Entrada facial</li><li>Detectores de metais</li></ul></div></article>
-      <article class="sol np rv"><div class="tx"><h3>Segurança patrimonial</h3><p>Vigilância, rondas eletrônicas, CFTV integrado, análise de risco e pronta resposta, com indicadores para cada posto.</p><ul><li>Vigilância</li><li>Rondas</li><li>CFTV</li><li>Análise de risco</li><li>Segurança pessoal</li></ul></div></article>
+      <article class="sol np rv"><div class="tx"><h3>Segurança de pessoas e patrimônio</h3><p>Vigilância, rondas eletrônicas, CFTV integrado, análise de risco e pronta resposta, com indicadores para cada posto.</p><ul><li>Vigilância</li><li>Rondas</li><li>CFTV</li><li>Análise de risco</li><li>Segurança pessoal</li></ul></div></article>
       <article class="sol np rv"><div class="tx"><h3>Facilities 4.0</h3><p>Limpeza, conservação, recepção, zeladoria e manutenção com auditoria por aplicativo e acompanhamento de SLA.</p><ul><li>Limpeza especializada</li><li>Recepção</li><li>Zeladoria</li><li>Manutenção predial</li></ul></div></article>
       <article class="sol np rv"><div class="tx"><h3>Locação de equipamentos</h3><p>Drones, câmeras térmicas, bodycams e pórticos detectores de metais para eventos e escolas, com alerta sonoro e luminoso, contagem de passagens e operação assistida.</p><ul><li>Drones</li><li>Câmeras térmicas</li><li>Bodycams</li><li>Pórticos detectores</li></ul></div></article>
     </div>
